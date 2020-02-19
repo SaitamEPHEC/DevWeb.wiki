@@ -18,7 +18,7 @@ Site de stage e-Sportif qui permettra de s'inscrire aux différents stages organ
 
 ## Aspect Technique
 
-- Back-end : Node.js (symphony)
+- Back-end : Node.js
 - Front-end : React ou Vue.js ou Angular
 - DB : mysql
 
