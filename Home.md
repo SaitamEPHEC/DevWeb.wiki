@@ -20,7 +20,7 @@ Site de stage e-Sportif qui permettra de s'inscrire aux différents stages organ
 
 - Back-end : Node.js
 - Front-end : React
-- DB : mysql
+- DB : à déterminer
 
 ## Outils de travail 
 
