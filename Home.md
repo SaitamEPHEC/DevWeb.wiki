@@ -18,9 +18,9 @@ Site de stage e-Sportif qui permettra de s'inscrire aux différents stages organ
 
 ## Aspect Technique
 
-- Back-end : Node.js
-- Front-end : React
-- DB : à déterminer
+- Back-end : Node.js | Ayant déjà de l'expérience avec javascript, nous avons choisis Node.js afin d'être des développeurs full stack js. De plus, Node.js a plusieurs gros avantages dont : npm, en javascript, avec de très bonnes performances (événements) , asynchrone.
+- Front-end : React | Nous avons choisis React car malgré que Vue.js semble être plus simple pour commencer, React semble être plus rapide pour coder une fois que l'on a un peu d'expérience, la syntaxe React est aussi très intuitive et proche du js.
+- DB : à déterminer (après le workshop sur les DB)
 
 ## Outils de travail 
 
