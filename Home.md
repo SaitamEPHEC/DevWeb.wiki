@@ -2,18 +2,19 @@
 
 ## Présentation du sujet
 
-Site de stage e-Sportif qui permettra de s'inscrire aux différents stages organisés par notre client en Wallonie. Le visiteur pourra obtenir une série d'informations sur les stages et pourra accéder aux différentes fonctionnalités de notre site en créant un compte utilisateur. 
+Site de stage e-Sportif qui permettra de s'inscrire aux différents stages organisés par notre client en Wallonie. Le visiteur pourra obtenir une série d'informations sur les stages (quand/où le stage se déroule, sur quel jeu, quels sont les points "éducatifs" du stage, qui sont les coachs) et pourra accéder aux différentes fonctionnalités de notre site en créant un compte utilisateur (voir ci-dessous). 
 
 ## Fonctionnalités
 
 - Le visiteur pourra accéder à une série d'informations concernant les stages. 
 - L'utilisateur pourra s'inscrire et se connecter à son compte. 
-- L'utilisateur pourra défier d'autres participants (rencontres 1 contre 1).
-- L'utilisateur pourra upload ses parties sur le site et recevoir des conseils personnalisés de la part des coachs
+- L'utilisateur pourra défier d'autres participants (rencontres 1 contre 1) en allant sur le profil de l'autre et en cliquant sur le bouton "défier".
+- L'utilisateur pourra upload ses parties (.rolf) sur le site permettant au coach de télécharger celui-ci, et de le lancer sur sa propre machine pour revoir la partie.
+- L'utilisateur pourra recevoir des conseils personnalisés de la part des coachs en allant sur son profil, il aura un résumé de l'ensemble des conseils.
 - Les utilisateur pourra parrainer un ami (déblocage de récompenses).
 - L'utilisateur aura accès à un système de messagerie afin de pouvoir entrer en contact avec ses coachs ainsi qu'avec d'autres utilisateurs. 
 - Le coach pourra avoir accès à la liste des utilisateurs inscrits au stage.
-- Le coach pourra donner des conseils personnalisés aux utilisateurs sur leurs profils.
+- Le coach pourra donner des conseils personnalisés aux utilisateurs sur leurs profils, et en cliquant "ajouter un commentaire".
 - L'administrateur pourra octroyer des privilèges aux coachs.
 
 ## Aspect Technique
